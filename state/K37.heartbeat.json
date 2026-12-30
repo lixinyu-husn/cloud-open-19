@@ -1,1 +1,14 @@
-{"key_id": "K37", "status": "DEPLOYED", "at": "2026-12-30T09:22:20.939514+00:00"}
+{
+ "key_id": "K37",
+ "last_probe": "2026-12-30T17:58:51.050270+00:00",
+ "triad": "T13",
+ "role": "A",
+ "peers": [
+  "K38",
+  "K39",
+  "K49",
+  "K50"
+ ],
+ "credential_status": "pending_relogin",
+ "envelope_sha256": "183ca6238403a5ac35194434e31a708319254517a92876b56845bb0d27870830"
+}
