@@ -4,9 +4,9 @@
  "triad": "B19",
  "guardian_role": "B",
  "repo": "lixinyu-husn/cloud-open-19",
- "status": "alive",
+ "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T00:59:03+00:00",
+ "at": "2026-12-30T02:00:26+00:00",
  "runner_os": "windows-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -54,54 +54,83 @@
   "A",
   "C"
  ],
+ "stage_health": {
+  "checked": 31,
+  "healthy": 20,
+  "dead": [
+   "CLOUD:always-on-a",
+   "CLOUD:always-on-b",
+   "CLOUD:always-on-c",
+   "CLOUD:always-on-heal",
+   "CLOUD:endless-paint",
+   "CLOUD:omni-cloud-compute-hunter",
+   "CLOUD:omni-deep-armor-swarm-100",
+   "CLOUD:omni-swarm-1e8",
+   "CLOUD:overnight-watchdog",
+   "CLOUD:triad-keepalive-a",
+   "CLOUD:triad-keepalive-c"
+  ],
+  "repaired": [
+   "CLOUD:omni-cloud-compute-hunter"
+  ],
+  "stage_kinds": [
+   "DISCOVER",
+   "SCHEDULE",
+   "EXECUTE",
+   "CHECK",
+   "REPAIR",
+   "HEARTBEAT",
+   "ISOLATE"
+  ]
+ },
  "checks": [
   {
    "id": "CLOUD:always-on-a",
    "name": "AI 24x7 Cloud Loop A",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:cancelled"
   },
   {
    "id": "CLOUD:always-on-b",
    "name": "AI 24x7 Cloud Loop B",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:cancelled"
   },
   {
    "id": "CLOUD:always-on-c",
    "name": "AI 24x7 Cloud Loop C (hourly watchdog)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:always-on-heal",
    "name": "AI 24x7 Immortal Cloud Healer (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:endless-paint",
    "name": "AI 24x7 Endless Paint & Cross-Session Heal (10m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:immortality-umbrella",
    "name": "AI 24x7 Immortality Umbrella (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-ask-evolve",
@@ -116,24 +145,24 @@
    "name": "omni-blindspot-conquest-v47",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-cloud-compute-hunter",
    "name": "AI 24x7 Omni Cloud Compute Hunter 100B (15m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-deep-armor-swarm-100",
    "name": "AI 24x7 Omni Deep Armor Swarm 100 -> Hourly Fusion",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-deep-armor",
@@ -172,8 +201,8 @@
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -188,16 +217,16 @@
    "name": "AI 24x7 Overnight Autonomous Watchdog (10m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:triad-keepalive-a",
    "name": "AI 24x7 Triad Keepalive A (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:triad-keepalive-b",
@@ -212,8 +241,8 @@
    "name": "AI 24x7 Triad Keepalive C (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:wb-remote-healer",
@@ -307,12 +336,64 @@
  "repair_receipts": [
   {
    "type": "project",
-   "id": "CLOUD:immortality-umbrella",
+   "id": "CLOUD:always-on-a",
    "result": "cooldown"
   },
   {
    "type": "project",
-   "id": "CLOUD:omni-blindspot-conquest-v47",
+   "id": "CLOUD:always-on-b",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:always-on-c",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:always-on-heal",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:endless-paint",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-cloud-compute-hunter",
+   "result": "dispatched",
+   "workflow": "omni-cloud-compute-hunter.yml",
+   "code": 204
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-deep-armor-swarm-100",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-swarm-1e8",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:overnight-watchdog",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-a",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-c",
+   "result": "cooldown"
+  },
+  {
+   "type": "triad_sibling",
+   "target": "A",
    "result": "cooldown"
   },
   {
@@ -323,55 +404,7 @@
   {
    "type": "cross_triangle",
    "from": "B19",
-   "target": "B03",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
-   "target": "B04",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
-   "target": "B07",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
-   "target": "B12",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
-   "target": "B13",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
    "target": "B16",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
-  },
-  {
-   "type": "cross_triangle",
-   "from": "B19",
-   "target": "B17",
    "result": "dispatch_failed",
    "workflow_rebuilt": false,
    "code": 404
