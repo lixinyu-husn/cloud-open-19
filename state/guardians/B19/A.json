@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-19",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T03:44:00+00:00",
+ "at": "2026-12-30T03:45:13+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -342,8 +342,11 @@
   },
   {
    "type": "cross_triangle",
+   "from": "B19",
    "target": "B15",
-   "result": "cooldown"
+   "result": "dispatch_failed",
+   "workflow_rebuilt": false,
+   "code": 404
   }
  ],
  "isolation": {
