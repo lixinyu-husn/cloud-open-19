@@ -1,0 +1,21 @@
+{
+  "key_id": "K37",
+  "generation": 1,
+  "salt": "3958567bcf72467132e8fc42a87989bb",
+  "owner_name": "mtt",
+  "owner_uid": "79673627-51de-4666-8997-2c2ef3517881",
+  "base_fp": "02a185e24d73",
+  "server_repo": "lixinyu-husn/cloud-open-19",
+  "envelope": "keys/K37-gen1.enc",
+  "cron": "36 */2 * * *",
+  "concurrency_group": "eternal-K37",
+  "triad_group": "T13",
+  "triad_role": "A",
+  "peers": [
+    "K38",
+    "K39",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
